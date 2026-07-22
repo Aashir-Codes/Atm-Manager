@@ -1,0 +1,13 @@
+# build artifacts
+AtmManager
+AtmRaylib
+*.exe
+*.o
+build/
+
+# runtime output
+receipts/
+
+# editor / tooling
+.claude/
+.vscode/
